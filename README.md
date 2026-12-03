@@ -1,84 +1,116 @@
-# AI Tool Usage Among College Students – Statistical Analysis
+AI Tool Usage Among College Students – Statistical Analysis
 
-## Project Overview
+Project Overview
 
 This project presents a statistical analysis of AI tool usage patterns among Indian college students using publicly available 2025 survey data.
 
 The analysis was performed using Microsoft Excel as part of a Statistics course project.
 
-## Project Objectives
+Project Objectives
 
-- Analyze students' preferences for different AI tools.
-- Explore daily AI usage patterns and primary use cases.
-- Examine students' awareness and trust in AI tools.
-- Investigate the perceived impact of AI usage on academic grades.
-- Apply statistical methods to interpret the collected data.
+Analyze students' preferences for different AI tools.
 
-## Dataset
+Explore daily AI usage patterns and primary use cases.
 
-- **Total Respondents:** 195
-- **Population Context:** Indian College Students
-- **Data Source:** Kaggle – AI Tool Usage by Indian College Students (2025)
+Examine students' awareness and trust in AI tools.
 
-## Statistical Methods Applied
+Investigate the perceived impact of AI usage on academic grades.
 
-### 1. Frequency Distribution
-- Frequency tables
-- Percentage distribution
+Apply statistical methods to interpret the collected data.
 
-### 2. Measures of Central Tendency
-- Mean
-- Median
-- Mode
+Dataset
 
-### 3. Measures of Dispersion
-- Range
-- Variance
-- Standard Deviation
-- Mean Absolute Deviation (MAD)
+Total Respondents: 195
 
-### 4. Quartiles and Outlier Detection
-- First Quartile (Q1)
-- Third Quartile (Q3)
-- Interquartile Range (IQR)
-- Outlier Detection
+Population Context: Indian College Students
 
-### 5. Distribution Analysis
-- Skewness
-- Kurtosis
+Data Source: Kaggle – AI Tool Usage by Indian College Students (2025)
 
-### 6. Relationship Analysis
-- Covariance
-- Pearson Correlation
-- Spearman Correlation
+Statistical Methods Applied
 
-### 7. Regression Analysis
-- Linear Regression
-- Regression Equation
-- Coefficient of Determination (R²)
+1. Frequency Distribution
 
-## Tools Used
+Frequency tables
 
-- Microsoft Excel
-- Microsoft PowerPoint
+Percentage distribution
 
-## Key Findings
+2. Measures of Central Tendency
 
-- Gemini was the most preferred AI tool among respondents.
-- The average daily AI usage was 2.44 hours.
-- Students reported mixed perceptions regarding the impact of AI tools on academic grades.
-- Correlation analysis showed very weak relationships between the selected variables.
-- Regression analysis indicated that daily usage hours alone were not a meaningful predictor of grade impact.
+Mean
 
-## Project Files
+Median
 
-- `THINK4-GROUP3.xlsx` – Excel workbook containing the dataset and statistical analysis.
-- `THINK4-GROUP3.pptx` – Presentation containing graphs, statistical interpretations, and conclusions.
+Mode
 
-## Data Source
+3. Measures of Dispersion
 
-[Kaggle – AI Tool Usage by Indian College Students (2025)](https://www.kaggle.com/datasets/rakeshkapilavai/ai-tool-usage-by-indian-college-students-2025/data)
+Range
 
-## Project Type
+Variance
+
+Standard Deviation
+
+Mean Absolute Deviation (MAD)
+
+4. Quartiles and Outlier Detection
+
+First Quartile (Q1)
+
+Third Quartile (Q3)
+
+Interquartile Range (IQR)
+
+Outlier Detection
+
+5. Distribution Analysis
+
+Skewness
+
+Kurtosis
+
+6. Relationship Analysis
+
+Covariance
+
+Pearson Correlation
+
+Spearman Correlation
+
+7. Regression Analysis
+
+Linear Regression
+
+Regression Equation
+
+Coefficient of Determination (R²)
+Tools Used
+
+Microsoft Excel
+
+Microsoft PowerPoint
+
+Key Findings
+
+Gemini was the most preferred AI tool among respondents.
+
+The average daily AI usage was 2.44 hours.
+
+Students reported mixed perceptions regarding the impact of AI tools on academic grades.
+
+Correlation analysis showed very weak relationships between the selected variables.
+
+Regression analysis indicated that daily usage hours alone were not a meaningful predictor of grade impact.
+
+Project Files
+
+THINK4-GROUP3.xlsx – Excel workbook containing the dataset and statistical analysis.
+
+THINK4-GROUP3.pptx – Presentation containing graphs, statistical interpretations, and conclusions.
+
+Data Source
+
+Kaggle – AI Tool Usage by Indian College Students (2025)
+
+Project Type
 
 Academic Group Project – Statistics & Probability Course
